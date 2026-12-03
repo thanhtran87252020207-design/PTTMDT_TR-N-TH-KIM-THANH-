@@ -1,101 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
-
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Trần Thị Kim Thanh — CSS Lab 04</title>
-    <link rel="stylesheet" href="portfolio.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 04 - Nhật ký du lịch Đà Nẵng</title>
+    <link rel="stylesheet" href="../portfolio.css">
 </head>
-
 <body>
-    <header>
-        <div class="hero">
-            <div>
-                <p class="eyebrow">UEH - PHÁT TRIỂN ỨNG DỤNG TMĐT</p>
-                <h1>Trần Thị<br>Kim Thanh</h1>
-                <p class="subtitle">Portfolio thực hành CSS cơ bản</p>
-                <p>MSSV 87252020207 · Lớp 26C3INF50902701</p><a class="button"
-                    href="https://github.com/thanhtran87252020207-design/PTTMDT_TR-N-TH-KIM-THANH-">GitHub Repository
-                    ↗</a>
-            </div><img src="avatar.jpg" alt="Ảnh đại diện Trần Thị Kim Thanh">
-        </div>
-    </header>
     <main>
-        <section class="intro">
-            <p class="eyebrow">CHƯƠNG 03 / LAB 04</p>
-            <h2>Introduction to CSS</h2>
-            <p>Thực hành cách dùng CSS để định dạng màu sắc, bố cục, kiểu chữ và trạng thái tương tác của tài liệu HTML.
-                Các kỹ thuật này là nền tảng để xây dựng giao diện thương mại điện tử dễ đọc, nhất quán và thân thiện
-                với người dùng.</p>
-        </section>
-        <section>
-            <h2>13 bài thực hành</h2>
-            <div class="grid"><a class="card" href="Lab04/lab04-exercise01.html"><span>EXERCISE 4.1</span>
-                    <h3>Adding Styles</h3>
-                    <p>Định dạng màu chữ đỏ và nền xám trực tiếp trên thẻ h1.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise02.html"><span>EXERCISE 4.2</span>
-                    <h3>Embedded Style Sheets</h3>
-                    <p>Khai báo CSS trong head; bỏ inline để tiêu đề xanh dương trên nền vàng. Dùng bộ chọn nhóm và font
-                        kế thừa.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise03.html"><span>EXERCISE 4.3</span>
-                    <h3>External Style Sheets</h3>
-                    <p>Liên kết tệp CSS riêng để định dạng header, footer, nav và font.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise04.html"><span>EXERCISE 4.4</span>
-                    <h3>Element, Class, and ID Selectors</h3>
-                    <p>Dùng ID reviews và class first để tạo đường viền, màu cam và chữ nghiêng.</p><b>Xem bài thực hành
-                        →</b>
-                </a><a class="card" href="Lab04/lab04-exercise05.html"><span>EXERCISE 4.5</span>
-                    <h3>Attribute Selectors</h3>
-                    <p>Dùng bộ chọn thuộc tính bắt đầu bằng Đà Nẵng, tạo gạch chấm xanh trong album ảnh.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise06.html"><span>EXERCISE 4.6</span>
-                    <h3>Pseudo Selectors and Lists</h3>
-                    <p>Thiết lập trạng thái link, visited, hover và menu nằm ngang.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise07.html"><span>EXERCISE 4.7</span>
-                    <h3>Contextual Selectors</h3>
-                    <p>Dùng bộ chọn cùng cấp h3 ~ p để đổi màu đoạn văn phù hợp.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise08.html"><span>EXERCISE 4.8</span>
-                    <h3>CSS Cascade</h3>
-                    <p>So sánh độ ưu tiên phần tử, class và ID; dòng cuối màu cam, 16pt.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise09.html"><span>EXERCISE 4.9</span>
-                    <h3>Borders, Margins, and Padding</h3>
-                    <p>Reset CSS; tạo margin, padding, nền xám và viền cho figure.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise10.html"><span>EXERCISE 4.10</span>
-                    <h3>Background Style</h3>
-                    <p>Định dạng khối Share và sử dụng ảnh sprite với background-position. ZIP không có share.png nên
-                        dùng sprite ở bước cuối.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise11.html"><span>EXERCISE 4.11</span>
-                    <h3>CSS Font Sizes</h3>
-                    <p>Thiết lập cỡ chữ bằng px và rem, cỡ cơ sở 100%.</p><b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise12.html"><span>EXERCISE 4.12</span>
-                    <h3>CSS Fonts</h3>
-                    <p>Khai báo font Lobster cho tiêu đề và Lato cho nội dung qua Google Fonts, có font dự phòng.</p>
-                    <b>Xem bài thực hành →</b>
-                </a><a class="card" href="Lab04/lab04-exercise13.html"><span>EXERCISE 4.13</span>
-                    <h3>CSS Paragraphs</h3>
-                    <p>Căn phải đoạn đầu, thụt đầu dòng đoạn thứ hai, tăng line-height và tạo bóng cho tiêu đề.</p>
-                    <b>Xem bài thực hành →</b>
-                </a></div>
-        </section>
-        <section class="intro">
-            <h2>Kiến thức và kỹ năng đã học</h2>
-            <ul>
-                <li>Phân biệt CSS nội tuyến, CSS nhúng và CSS liên kết ngoài.</li>
-                <li>Chọn phần tử theo class, ID, thuộc tính, trạng thái và quan hệ trong HTML.</li>
-                <li>Hiểu cascade, specificity và thứ tự khai báo.</li>
-                <li>Kiểm soát margin, padding, border, nền và sprite.</li>
-                <li>Điều chỉnh font, cỡ chữ, khoảng cách và căn lề đoạn văn.</li>
-            </ul>
-            <h2>Tự đánh giá</h2>
-            <p>Qua Lab 04, em hiểu rõ hơn cách CSS thay đổi giao diện mà không cần sửa cấu trúc nội dung HTML. Bài Box
-                Model hữu ích nhất vì giúp em phân biệt khoảng cách bên trong, bên ngoài và đường viền của phần tử. Em
-                nhận thấy việc chọn đúng selector và hiểu cascade giúp tránh lỗi định dạng khi nhiều quy tắc cùng tác
-                động lên một thành phần. Trong thương mại điện tử, em có thể áp dụng CSS để trình bày thẻ sản phẩm,
-                thiết kế menu, nút mua hàng và bố trí khoảng cách hợp lý. Em cần luyện tập thêm về bố cục thích ứng và
-                cách tổ chức CSS để giao diện dễ bảo trì.</p>
-        </section>
+        <a href="../index.html">← Trang chủ portfolio</a>
+        <h1>Nhật ký du lịch Đà Nẵng</h1>
+        <p>13 bài thực hành CSS cá nhân hóa của Trần Thị Kim Thanh - 87252020207.</p>
+        <div class="grid">
+            <a class="card" href="lab04-exercise01.html">
+                <span>EXERCISE 4.1 - Inline CSS</span>
+                <h3>Mở đầu nhật ký Bà Nà Hills</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise02.html">
+                <span>EXERCISE 4.2 - Embedded CSS</span>
+                <h3>Cầu Vàng giữa trời mây</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise03.html">
+                <span>EXERCISE 4.3 - External CSS</span>
+                <h3>Sổ tay du lịch Hội An</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise04.html">
+                <span>EXERCISE 4.4 - Element, Class, ID</span>
+                <h3>Khoảng lặng tại chùa Linh Ứng</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise05.html">
+                <span>EXERCISE 4.5 - Attribute Selectors</span>
+                <h3>Album sáu khoảnh khắc</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise06.html">
+                <span>EXERCISE 4.6 - Pseudo-class</span>
+                <h3>Khám phá Bà Nà Hills</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise07.html">
+                <span>EXERCISE 4.7 - Contextual Selectors</span>
+                <h3>Những góc nhìn</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise08.html">
+                <span>EXERCISE 4.8 - CSS Cascade</span>
+                <h3>Ghi chú ưu tiên</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise09.html">
+                <span>EXERCISE 4.9 - CSS Box Model</span>
+                <h3>Bưu thiếp từ Đà Nẵng</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise10.html">
+                <span>EXERCISE 4.10 - Background Style</span>
+                <h3>Album Hội An</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise11.html">
+                <span>EXERCISE 4.11 - Font Sizes</span>
+                <h3>Cẩm nang dễ đọc</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise12.html">
+                <span>EXERCISE 4.12 - CSS Fonts</span>
+                <h3>Nhật ký kiểu chữ</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+            <a class="card" href="lab04-exercise13.html">
+                <span>EXERCISE 4.13 - CSS Paragraphs</span>
+                <h3>Dòng nhật ký</h3>
+                <b>Xem bài thực hành →</b>
+            </a>
+        </div>
     </main>
-    <footer>Trần Thị Kim Thanh · 87252020207 · Lab 04 CSS cơ bản</footer>
 </body>
-
 </html>
